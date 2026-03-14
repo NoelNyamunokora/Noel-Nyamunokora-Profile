@@ -1,34 +1,35 @@
 import { motion } from "framer-motion";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Database, Layout, PenTool, Server } from "lucide-react";
+import { Cpu, Users } from "lucide-react";
 
 export function Skills() {
   const skillCategories = [
     {
-      title: "Frontend",
-      icon: Layout,
-      description: "Building responsive, accessible interfaces",
-      skills: ["React", "TypeScript", "Next.js", "Tailwind CSS", "Framer Motion", "Vue", "Redux", "Zustand"]
+      title: "Technical Skills",
+      icon: Cpu,
+      description: "Hands-on IT expertise and technical capabilities",
+      skills: [
+        "IT Support",
+        "Network Administration",
+        "Software Installation & Configuration",
+        "Help Desk Support",
+        "Programming Languages",
+      ]
     },
     {
-      title: "Backend",
-      icon: Server,
-      description: "Architecting scalable APIs and services",
-      skills: ["Node.js", "Express", "Python", "Go", "GraphQL", "REST APIs", "WebSockets"]
+      title: "Soft Skills",
+      icon: Users,
+      description: "People and professional competencies",
+      skills: [
+        "Customer Service & Communication",
+        "Problem Solving & Decision Making",
+        "Innovation",
+        "Collaboration",
+        "Time Management",
+        "Adaptability",
+      ]
     },
-    {
-      title: "Database",
-      icon: Database,
-      description: "Designing efficient data models",
-      skills: ["PostgreSQL", "MongoDB", "Redis", "Prisma", "Drizzle ORM", "Supabase", "Firebase"]
-    },
-    {
-      title: "Tools & Design",
-      icon: PenTool,
-      description: "Streamlining workflows and delivery",
-      skills: ["Git", "Docker", "AWS", "Figma", "Vercel", "Jest", "Cypress", "CI/CD"]
-    }
   ];
 
   return (
@@ -58,7 +59,7 @@ export function Skills() {
           </motion.h2>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid md:grid-cols-2 gap-6 max-w-3xl mx-auto">
           {skillCategories.map((category, idx) => (
             <motion.div
               key={category.title}
