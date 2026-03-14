@@ -68,7 +68,7 @@ export function Contact() {
             </h2>
             
             <p className="text-lg text-muted-foreground mb-12 max-w-lg">
-              Whether you have a project in mind, a question about my work, or just want to say hi, I'd love to hear from you.
+              Whether you have a project in mind or a question about my work, I'd love to hear from you.
             </p>
 
             <div className="space-y-8">
