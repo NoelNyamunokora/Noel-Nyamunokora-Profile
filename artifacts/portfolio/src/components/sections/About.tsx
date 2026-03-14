@@ -49,15 +49,13 @@ export function About() {
             
             <div className="space-y-4 text-lg text-muted-foreground mb-10 leading-relaxed">
               <p>
-                I'm a software engineer with a deep love for creating elegant, 
-                user-centric digital experiences. My journey started back in college 
-                when I built my first web app, and I've been obsessed with the intersection 
-                 of design and technology ever since.
+                As an energetic and ambitious IT professional, I bring a strong passion for continuous learning and growth to every project I undertake. With a Bachelor's degree in Information Technology from Zimbabwe Open University (December 2024), I possess a solid foundation in IT principles and practices. Through internships and hands-on projects, I've developed a proven ability to tackle complex challenges, adapt to rapidly evolving technologies, and deliver effective solutions.
               </p>
               <p>
-                Currently, I focus on building accessible, inclusive products and digital 
-                experiences using React, TypeScript, and Node.js. I believe that good code 
-                is meant to be read by humans, and great design is invisible to the user.
+                With a keen eye for innovation and a drive to stay ahead of the curve, I thrive in fast-paced environments where no two challenges are the same. My expertise spans a range of technical areas and IT support. I'm committed to leveraging my skills and experience to drive business growth, improve efficiency, and enhance user experiences.
+              </p>
+              <p>
+                I'm driven by a desire to make a meaningful impact through technology. I believe that IT has the power to transform businesses, communities, and lives. I'm excited to apply my skills and experience in a professional environment, working with like-minded individuals who share my passion for innovation and growth. Let's connect and explore how I can contribute to your team's success.
               </p>
             </div>
 
