@@ -14,7 +14,7 @@ const projects = [
     title: "Bizzy Fire Protection Services — MIS",
     description: "A Management Information System built for Bizzy Fire Protection Services to streamline operations, manage client records, track service schedules, and generate reports for decision-making.",
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80&fit=crop",
-    tags: ["PHP", "MySQL", "Bootstrap", "CRUD", "Reporting"],
+    tags: ["HTML", "CSS", "Bootstrap", "Flask", "JavaScript", "SQL"],
     liveUrl: "#",
     githubUrl: "#"
   },
@@ -22,7 +22,7 @@ const projects = [
     title: "Fuel Management System",
     description: "A system designed to track and manage fuel consumption, allocations, and inventory across vehicles and departments — improving accountability and reducing waste.",
     image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=800&q=80&fit=crop",
-    tags: ["Python", "Django", "PostgreSQL", "REST API", "Dashboard"],
+    tags: ["HTML", "CSS", "Bootstrap", "Flask", "JavaScript", "SQL"],
     liveUrl: "#",
     githubUrl: "#"
   }
