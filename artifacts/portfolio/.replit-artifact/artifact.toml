@@ -1,6 +1,6 @@
 kind = "web"
 previewPath = "/"
-title = "Portfolio"
+title = "Noel Nyamunokora Profile"
 version = "1.0.0"
 id = "artifacts/portfolio"
 router = "path"

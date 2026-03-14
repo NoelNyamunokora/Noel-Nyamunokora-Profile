@@ -70,7 +70,7 @@ export function Hero() {
               </a>
             </Button>
             <Button asChild variant="outline" size="lg" className="w-full sm:w-auto rounded-full px-8 h-14 text-base bg-background/50 backdrop-blur-sm">
-              <a href="#contact">
+              <a href={`${import.meta.env.BASE_URL}Noel_Nyamunokora_Resume.pdf`} download="Noel_Nyamunokora_Resume.pdf">
                 <Download className="mr-2 h-5 w-5" />
                 Download Resume
               </a>
