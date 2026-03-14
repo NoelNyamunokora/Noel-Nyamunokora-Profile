@@ -59,7 +59,7 @@ export function Hero() {
             variants={itemVars} 
             className="text-lg md:text-xl text-muted-foreground max-w-xl mb-10 leading-relaxed"
           >
-            Hi, I'm Alex Morgan. A full-stack developer specializing in building
+            Hi, I'm Noel Nyamunokora. A full-stack developer specializing in building
             exceptional, high-performance, and visually stunning web applications.
           </motion.p>
 

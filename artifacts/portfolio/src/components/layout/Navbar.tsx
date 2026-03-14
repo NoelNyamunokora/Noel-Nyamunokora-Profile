@@ -37,7 +37,7 @@ export function Navbar() {
           href="#"
           className="text-2xl font-bold font-display tracking-tighter text-foreground hover:opacity-80 transition-opacity"
         >
-          AM<span className="text-primary">.</span>
+          NN<span className="text-primary">.</span>
         </a>
 
         {/* Desktop Nav */}

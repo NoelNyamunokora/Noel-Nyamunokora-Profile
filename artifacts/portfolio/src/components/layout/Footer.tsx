@@ -8,10 +8,10 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
         <div className="flex items-center gap-2">
           <span className="text-2xl font-bold font-display tracking-tighter text-foreground">
-            AM<span className="text-primary">.</span>
+            NN<span className="text-primary">.</span>
           </span>
           <span className="text-muted-foreground text-sm border-l border-border pl-4 ml-2">
-            © {currentYear} Alex Morgan. All rights reserved.
+            © {currentYear} Noel Nyamunokora. All rights reserved.
           </span>
         </div>
 
