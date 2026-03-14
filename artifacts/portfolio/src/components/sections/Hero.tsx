@@ -59,8 +59,7 @@ export function Hero() {
             variants={itemVars} 
             className="text-lg md:text-xl text-muted-foreground max-w-xl mb-10 leading-relaxed"
           >
-            Hi, I'm Noel Nyamunokora. A full-stack developer specializing in building
-            exceptional, high-performance, and visually stunning web applications.
+            Hi, I'm Noel Nyamunokora, a motivated Junior IT Professional with a strong enthusiasm for IT and a drive to deliver innovative solutions.
           </motion.p>
 
           <motion.div variants={itemVars} className="flex flex-col sm:flex-row items-center gap-4">
