@@ -5,26 +5,26 @@ import { Badge } from "@/components/ui/badge";
 
 const projects = [
   {
-    title: "Nimbus Analytics",
-    description: "A comprehensive real-time data visualization dashboard for enterprise SaaS metrics. Built with React, D3.js, and WebSockets.",
-    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80&fit=crop", // abstract dashboard feel
-    tags: ["React", "TypeScript", "Tailwind", "TanStack Query", "Recharts"],
+    title: "Bizzy Fire Protection Services — Website",
+    description: "A professional corporate website for Bizzy Fire Protection Services, showcasing their services, certifications, and contact information. Designed for a clean user experience and easy navigation.",
+    image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80&fit=crop",
+    tags: ["HTML", "CSS", "JavaScript", "Responsive Design"],
     liveUrl: "#",
     githubUrl: "#"
   },
   {
-    title: "EcoStore Platform",
-    description: "Full-stack headless e-commerce solution with dynamic inventory, AI-powered search, and secure payment processing.",
-    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80&fit=crop", // code / commerce feel
-    tags: ["Next.js", "Node.js", "PostgreSQL", "Stripe", "Prisma"],
+    title: "Bizzy Fire Protection Services — MIS",
+    description: "A Management Information System built for Bizzy Fire Protection Services to streamline operations, manage client records, track service schedules, and generate reports for decision-making.",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80&fit=crop",
+    tags: ["PHP", "MySQL", "Bootstrap", "CRUD", "Reporting"],
     liveUrl: "#",
     githubUrl: "#"
   },
   {
-    title: "Chronos Task Manager",
-    description: "Collaborative productivity tool featuring real-time updates, kanban boards, and advanced team permissions.",
-    image: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&q=80&fit=crop", // app ui aesthetic
-    tags: ["Vue", "Express", "MongoDB", "Socket.io", "Docker"],
+    title: "Fuel Management System",
+    description: "A system designed to track and manage fuel consumption, allocations, and inventory across vehicles and departments — improving accountability and reducing waste.",
+    image: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=800&q=80&fit=crop",
+    tags: ["Python", "Django", "PostgreSQL", "REST API", "Dashboard"],
     liveUrl: "#",
     githubUrl: "#"
   }
