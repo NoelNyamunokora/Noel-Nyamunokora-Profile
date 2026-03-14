@@ -6,7 +6,7 @@ const projects = [
     title: "Bizzy Fire Protection Services — Website",
     description: "A professional corporate website for Bizzy Fire Protection Services, showcasing their services, certifications, and contact information. Designed for a clean user experience and easy navigation.",
     image: `${import.meta.env.BASE_URL}images/bizzy-website.png`,
-    tags: ["HTML", "CSS", "JavaScript", "Responsive Design"],
+    tags: ["HTML", "CSS", "Bootstrap", "Flask", "JavaScript"],
     liveUrl: "#",
     githubUrl: "#"
   },
