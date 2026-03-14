@@ -1,0 +1,18 @@
+packages:
+  "framer-motion": "For highly polished page transitions and scroll-triggered section reveal animations"
+  "react-hook-form": "For robust contact form state management"
+  "@hookform/resolvers": "For integrating Zod validation with the contact form"
+  "zod": "For contact form schema validation"
+
+images:
+  - path: "artifacts/portfolio/public/images/hero-bg.png"
+    description: "Abstract, very subtle dark geometric mesh background with extremely soft gradients in dark slate and muted indigo. Minimalist, clean, premium corporate feel. Not too busy, lots of negative space."
+    aspect_ratio: "16:9"
+  - path: "artifacts/portfolio/public/images/profile-avatar.png"
+    description: "A highly professional, minimalist, and artistic 3D illustrated avatar of a modern software developer. Clean aesthetic, soft lighting, monochromatic background. Focus on the face/shoulders, wearing smart casual attire."
+    aspect_ratio: "1:1"
+
+notes:
+  - This is a frontend-only portfolio, no actual backend API endpoints are used.
+  - The contact form simulates a network request with a timeout and a success toast.
+  - Smooth scrolling is handled via native CSS scroll-behavior.
