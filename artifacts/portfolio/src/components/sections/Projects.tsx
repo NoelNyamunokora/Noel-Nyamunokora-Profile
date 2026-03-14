@@ -55,16 +55,6 @@ export function Projects() {
               Featured <span className="text-muted-foreground">projects.</span>
             </motion.h2>
           </div>
-          <motion.div
-            initial={{ opacity: 0, x: 20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.2 }}
-          >
-            <Button variant="outline" className="rounded-full px-6">
-              View All on GitHub <Github className="ml-2 w-4 h-4" />
-            </Button>
-          </motion.div>
         </div>
 
         <div className="grid lg:grid-cols-3 gap-8">
