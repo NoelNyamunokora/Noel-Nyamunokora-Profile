@@ -1,13 +1,11 @@
 import { motion } from "framer-motion";
-import { Code, Users, Cpu, Trophy } from "lucide-react";
+import { Code, Trophy } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 
 export function About() {
   const stats = [
-    { icon: Trophy, label: "Experience", value: "5+ Years" },
-    { icon: Code, label: "Projects", value: "40+ Built" },
-    { icon: Users, label: "Clients", value: "25+ Happy" },
-    { icon: Cpu, label: "Tech Stack", value: "12+ Tools" },
+    { icon: Trophy, label: "Experience", value: "2 Years" },
+    { icon: Code, label: "Projects", value: "3 Built" },
   ];
 
   return (
