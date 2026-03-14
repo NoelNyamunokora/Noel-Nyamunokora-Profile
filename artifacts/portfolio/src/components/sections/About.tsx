@@ -24,7 +24,7 @@ export function About() {
           >
             <div className="aspect-square relative rounded-3xl overflow-hidden shadow-2xl border border-border/50">
               <img 
-                src={`${import.meta.env.BASE_URL}images/profile-avatar.png`} 
+                src={`${import.meta.env.BASE_URL}images/profile-avatar.jpg`} 
                 alt="Noel Nyamunokora - Full Stack Developer" 
                 className="w-full h-full object-cover"
               />
