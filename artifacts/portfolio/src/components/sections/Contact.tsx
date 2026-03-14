@@ -118,7 +118,7 @@ export function Contact() {
                       <FormItem>
                         <FormLabel className="text-sm font-medium text-foreground">Name</FormLabel>
                         <FormControl>
-                          <Input placeholder="John Doe" className="h-12 bg-background border-border rounded-xl px-4 focus-visible:ring-1 focus-visible:ring-primary/50" {...field} />
+                          <Input className="h-12 bg-background border-border rounded-xl px-4 focus-visible:ring-1 focus-visible:ring-primary/50" {...field} />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -132,7 +132,7 @@ export function Contact() {
                       <FormItem>
                         <FormLabel className="text-sm font-medium text-foreground">Email address</FormLabel>
                         <FormControl>
-                          <Input placeholder="john@example.com" type="email" className="h-12 bg-background border-border rounded-xl px-4 focus-visible:ring-1 focus-visible:ring-primary/50" {...field} />
+                          <Input type="email" className="h-12 bg-background border-border rounded-xl px-4 focus-visible:ring-1 focus-visible:ring-primary/50" {...field} />
                         </FormControl>
                         <FormMessage />
                       </FormItem>
@@ -147,7 +147,6 @@ export function Contact() {
                         <FormLabel className="text-sm font-medium text-foreground">Message</FormLabel>
                         <FormControl>
                           <Textarea 
-                            placeholder="Tell me about your project..." 
                             className="min-h-[150px] resize-none bg-background border-border rounded-xl p-4 focus-visible:ring-1 focus-visible:ring-primary/50" 
                             {...field} 
                           />
