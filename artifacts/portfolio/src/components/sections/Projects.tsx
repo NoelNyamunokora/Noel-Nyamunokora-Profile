@@ -79,15 +79,6 @@ export function Projects() {
               transition={{ delay: idx * 0.15, duration: 0.6 }}
               className="group flex flex-col bg-card rounded-3xl overflow-hidden border border-border shadow-sm hover:shadow-xl transition-all duration-500"
             >
-              <div className="aspect-[4/3] overflow-hidden relative bg-muted">
-                {/* project placeholder image */}
-                <img 
-                  src={project.image} 
-                  alt={project.title} 
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-background/10 group-hover:bg-transparent transition-colors duration-500" />
-              </div>
               
               <div className="p-8 flex flex-col flex-grow">
                 <h3 className="text-2xl font-bold font-display text-foreground mb-3 group-hover:text-primary transition-colors">
