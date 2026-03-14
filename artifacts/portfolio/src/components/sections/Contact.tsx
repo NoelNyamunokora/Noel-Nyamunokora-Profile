@@ -93,8 +93,8 @@ export function Contact() {
                   <a href="tel:+2630784158452" className="text-xl font-bold text-foreground hover:text-primary transition-colors block">
                     0784 158 452
                   </a>
-                  <a href="tel:+2630781867971" className="text-xl font-bold text-foreground hover:text-primary transition-colors block mt-1">
-                    0781 867 971
+                  <a href="tel:+2630718867971" className="text-xl font-bold text-foreground hover:text-primary transition-colors block mt-1">
+                    0718 867 971
                   </a>
                 </div>
               </div>
