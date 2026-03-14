@@ -1,6 +1,4 @@
 import { motion } from "framer-motion";
-import { ExternalLink, Github } from "lucide-react";
-import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 
 const projects = [
@@ -96,18 +94,6 @@ export function Projects() {
                   ))}
                 </div>
                 
-                <div className="flex items-center gap-3 mt-auto pt-4 border-t border-border/40">
-                  <Button asChild size="sm" className="flex-1 rounded-full">
-                    <a href={project.liveUrl} target="_blank" rel="noreferrer">
-                      Live Demo <ExternalLink className="ml-2 w-3 h-3" />
-                    </a>
-                  </Button>
-                  <Button asChild variant="outline" size="sm" className="flex-1 rounded-full">
-                    <a href={project.githubUrl} target="_blank" rel="noreferrer">
-                      Source Code <Github className="ml-2 w-3 h-3" />
-                    </a>
-                  </Button>
-                </div>
               </div>
             </motion.div>
           ))}
