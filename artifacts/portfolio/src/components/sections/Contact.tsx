@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { MapPin, Mail, MessageSquare, Loader2, CheckCircle2 } from "lucide-react";
+import { Phone, Mail, MessageSquare, Loader2, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -78,22 +78,24 @@ export function Contact() {
                 </div>
                 <div>
                   <h4 className="text-sm font-medium text-muted-foreground uppercase tracking-wider mb-1">Email</h4>
-                  <a href="mailto:hello@alexmorgan.dev" className="text-xl font-bold text-foreground hover:text-primary transition-colors">
-                    hello@alexmorgan.dev
+                  <a href="mailto:nyamunokoranoel@outlook.com" className="text-xl font-bold text-foreground hover:text-primary transition-colors">
+                    nyamunokoranoel@outlook.com
                   </a>
                 </div>
               </div>
               
               <div className="flex items-start gap-4">
                 <div className="p-4 bg-secondary/80 rounded-2xl text-primary">
-                  <MapPin className="w-6 h-6" />
+                  <Phone className="w-6 h-6" />
                 </div>
                 <div>
-                  <h4 className="text-sm font-medium text-muted-foreground uppercase tracking-wider mb-1">Location</h4>
-                  <p className="text-xl font-bold text-foreground">
-                    San Francisco, CA<br/>
-                    <span className="text-base font-normal text-muted-foreground">Available for remote work worldwide</span>
-                  </p>
+                  <h4 className="text-sm font-medium text-muted-foreground uppercase tracking-wider mb-1">Phone</h4>
+                  <a href="tel:+2630784158452" className="text-xl font-bold text-foreground hover:text-primary transition-colors block">
+                    0784 158 452
+                  </a>
+                  <a href="tel:+2630781867971" className="text-xl font-bold text-foreground hover:text-primary transition-colors block mt-1">
+                    0781 867 971
+                  </a>
                 </div>
               </div>
             </div>
